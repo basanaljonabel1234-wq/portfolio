@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+        <meta charset="UTF-8">
+        <title>My Portfolio</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <link rel="stylesheet" href="style.css">
+
+    </head>
+    <body>
+
+        <!-- NAVBAR -->
+        <header>
+            <nav class="navbar">
+
+                <div class="logo">My Portfolio</div>
+
+                <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#projects">My Projects</a></li>
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#contact">Contacts</a></li>
+                </ul>
+
+                <div class="hamburger">&#9776;</div>
+
+            </nav>
+        </header>
+
+
+        <!-- HOME -->
+        <section id="home" class="section home">
+
+            <div class="home-container">
+
+                <div class="home-text">
+                    <h1>Hello, I'm <span class="highlight">Jonabel Basanal</span></h1>
+                    <h2 class="typing">Second Year College Student</h2>
+                </div>
+
+                <div class="home-image">
+                    <img src="basanal.jpg" alt="Profile Image">
+                </div>
+
+            </div>
+
+        </section>
+
+        <section id="projects" class="section">
+
+            <h2>My Projects</h2>
+
+            <div class="project-grid">
+
+                <div class="project-card">
+                    <h3>Embedded System</h3>
+                    <button onclick="openModal('embedded.jpg')">Click here</button>
+                    <p>This project focuses on building o robot using Arduino and sensors</p>
+                </div>
+
+                <div class="project-card">
+                    <h3>Ethics</h3>
+                    <button onclick="openModal('ethics.jpg')">Click here</button>
+                    <p>This is the business website we made for ethics projects.</p>
+                </div>
+
+                <div class="project-card">
+                    <h3>Discrete Structures 2</h3>
+                    <button onclick="openModal('discrete2.jpg')">Click here</button>
+                    <p>We made a research about the Number Theory, Cryptograph, and Probability Theory</p>
+                </div>
+
+                <div class="project-card">
+                    <h3>Multimedia System</h3>
+                    <button onclick="openModal('multi.jpg')">Click here</button>
+                    <p>An Activity where they made in the laboratory for multimedia subject.</p>
+                </div>
+
+                <div class="project-card">
+                    <h3>Contemporary World</h3>
+                    <button onclick="openModal('contemporary world.jpg')">Click here</button>
+                    <p></p>This project we made in contemporary world A study about ethical issues and responsibilities in information technology.
+                </div>
+
+                <div class="project-card">
+                    <h3>Entrepreneurial Mind</h3>
+
+                    <video controls>
+                    <source src="vidpitch.mp4" type="video/mp4">
+                    Your browser does not support video
+                    </video>
+
+                    <p>This is the video we made for the start up presentation..</p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <div id="projectModal" class="modal">
+
+            <span class="close">&times;</span>
+
+            <img class="modal-content" id="modalImage">
+
+        </div>
+
+        <section id="about" class="section about">
+
+            <div class="about-container">
+
+                <div class="about-image">
+                    <img src="pic2.jpg">
+                </div>
+
+                <div class="about-text">
+
+                    <h2>About Me</h2>
+
+                    <p>
+                    I'm Jonabel Basanal a second-year college student who is working hard to reach my dreams. I'm still learning and growing, facing challenges while improving my skills step by step. Even when things are difficult, I keep going and do my best in my studies. I value education because I know it will help me build a better future. Through patience and determination, I continue to move forward with hope and confidence.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section id="contact" class="section contact">
+
+            <h2>Contact Me</h2>
+
+            <div class="contact-container">
+
+
+                <div class="contact-card">
+                    <a href="https://www.facebook.com/share/176K2DmmH3/" target="_blank">
+                    <i class="fab fa-facebook"></i>
+                    <h3>Facebook</h3>
+                    <p>Jonabel Basanal</p>
+                    </a>
+                </div>
+
+
+                <div class="contact-card">
+                    <i class="fab fa-whatsapp"></i>
+                    <h3>WhatsApp</h3>
+                    <p>+63 9276677947</p>
+                </div>
+
+
+                <div class="contact-card">
+                    <i class="fas fa-phone"></i>
+                    <h3>Phone</h3>
+                    <p>+63 9276677947</p>
+                </div>
+
+
+                <div class="contact-card">
+                    <i class="fas fa-envelope"></i>
+                    <h3>Email</h3>
+                    <p>basanaljonabel1234@gmail.com</p>
+                </div>
+
+
+                <div class="contact-card">
+                    <a href="https://www.instagram.com/jonabelbasanal" target="_blank">
+                    <i class="fab fa-instagram"></i>
+                    <h3>Instagram</h3>
+                    <p>@jonabelbasanal</p>
+                    </a>
+                </div>
+
+
+                <div class="contact-card">
+                    <a href="https://www.tiktok.com/@abeng" target="_blank">
+                    <i class="fab fa-tiktok"></i>
+                    <h3>TikTok</h3>
+                    <p>@abeng</p>
+                    </a>
+                </div>
+
+
+            </div>
+        </section>
+
+
+        <script src="script.js"></script>
+
+    </body>
+</html>
